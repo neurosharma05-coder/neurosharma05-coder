@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="assets/profile-banner-2.webp" width="100%" alt="Anubhav Sharma profile banner" />
+</div>
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11001C,50:3B1764,100:8B5CF6&height=190&section=header&text=ANUBHAV%20SHARMA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20Engineering%20%7C%20Cloud&descAlignY=60&descSize=16" width="100%" />
 
