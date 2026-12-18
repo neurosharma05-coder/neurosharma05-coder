@@ -4,16 +4,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11001C,50:3B1764,100:8B5CF6&height=190&section=header&text=ANUBHAV%20SHARMA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20Engineering%20%7C%20Cloud&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C120D,50:70452B,100:B77B4D&height=190&section=header&text=ANUBHAV%20SHARMA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20Engineering%20%7C%20Cloud&descAlignY=60&descSize=16" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=B388FF&center=true&vCenter=true&width=850&lines=Cybersecurity+%26+GRC;AI+%2F+ML+Systems+Builder;Cloud+%26+Application+Security;Turning+complex+problems+into+working+systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=D5A477&center=true&vCenter=true&width=850&lines=Cybersecurity+%26+GRC;AI+%2F+ML+Systems+Builder;Cloud+%26+Application+Security;Turning+complex+problems+into+working+systems)](https://git.io/typing-svg)
 
 <table align="center" width="95%" cellpadding="0" cellspacing="0">
   <tr>
     <td align="center" valign="middle" bgcolor="#555555" width="27%" style="padding:16px;">
       <b><font color="#FFFFFF">ENGINEERING<br/>SNAPSHOT</font></b>
     </td>
-    <td align="center" valign="middle" bgcolor="#21002E" style="padding:16px;">
+    <td align="center" valign="middle" bgcolor="#2B1B12" style="padding:16px;">
       <font color="#FFFFFF"><b>4× HACKATHON FINALIST</b><br/>
       Threat Detection • Full Stack Dev • Async/REST/gRPC • Microservices<br/>
       Agentic AI &amp; RAG (LangGraph, pgvector, BGE) • ML — OCR/ELA/OpenCV<br/>
@@ -23,9 +23,9 @@
 </table>
 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Sharma-11001C?style=for-the-badge&logo=linkedin&logoColor=B388FF)](https://www.linkedin.com/in/sgtanubhav)
-[![GitHub](https://img.shields.io/badge/GitHub-neurosharma05--coder-11001C?style=for-the-badge&logo=github&logoColor=B388FF)](https://github.com/neurosharma05-coder)
-[![Profile Views](https://komarev.com/ghpvc/?username=neurosharma05-coder&label=PROFILE+VIEWS&color=5B2A86&style=for-the-badge)](https://github.com/neurosharma05-coder)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Sharma-1C120D?style=for-the-badge&logo=linkedin&logoColor=D5A477)](https://www.linkedin.com/in/sgtanubhav)
+[![GitHub](https://img.shields.io/badge/GitHub-neurosharma05--coder-1C120D?style=for-the-badge&logo=github&logoColor=D5A477)](https://github.com/neurosharma05-coder)
+[![Profile Views](https://komarev.com/ghpvc/?username=neurosharma05-coder&label=PROFILE+VIEWS&color=805334&style=for-the-badge)](https://github.com/neurosharma05-coder)
 
 </div>
 
@@ -62,28 +62,28 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-11001C?style=for-the-badge&logo=python&logoColor=B388FF)
-![C++](https://img.shields.io/badge/C%2B%2B-11001C?style=for-the-badge&logo=cplusplus&logoColor=B388FF)
-![TypeScript](https://img.shields.io/badge/TypeScript-11001C?style=for-the-badge&logo=typescript&logoColor=B388FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-11001C?style=for-the-badge&logo=javascript&logoColor=B388FF)
+![Python](https://img.shields.io/badge/Python-1C120D?style=for-the-badge&logo=python&logoColor=D5A477)
+![C++](https://img.shields.io/badge/C%2B%2B-1C120D?style=for-the-badge&logo=cplusplus&logoColor=D5A477)
+![TypeScript](https://img.shields.io/badge/TypeScript-1C120D?style=for-the-badge&logo=typescript&logoColor=D5A477)
+![JavaScript](https://img.shields.io/badge/JavaScript-1C120D?style=for-the-badge&logo=javascript&logoColor=D5A477)
 
 **AI, Backend & Data**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-11001C?style=for-the-badge&logo=fastapi&logoColor=B388FF)
-![PyTorch](https://img.shields.io/badge/PyTorch-11001C?style=for-the-badge&logo=pytorch&logoColor=B388FF)
-![OpenCV](https://img.shields.io/badge/OpenCV-11001C?style=for-the-badge&logo=opencv&logoColor=B388FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-11001C?style=for-the-badge&logo=postgresql&logoColor=B388FF)
-![Redis](https://img.shields.io/badge/Redis-11001C?style=for-the-badge&logo=redis&logoColor=B388FF)
-![Neo4j](https://img.shields.io/badge/Neo4j-11001C?style=for-the-badge&logo=neo4j&logoColor=B388FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-1C120D?style=for-the-badge&logo=fastapi&logoColor=D5A477)
+![PyTorch](https://img.shields.io/badge/PyTorch-1C120D?style=for-the-badge&logo=pytorch&logoColor=D5A477)
+![OpenCV](https://img.shields.io/badge/OpenCV-1C120D?style=for-the-badge&logo=opencv&logoColor=D5A477)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1C120D?style=for-the-badge&logo=postgresql&logoColor=D5A477)
+![Redis](https://img.shields.io/badge/Redis-1C120D?style=for-the-badge&logo=redis&logoColor=D5A477)
+![Neo4j](https://img.shields.io/badge/Neo4j-1C120D?style=for-the-badge&logo=neo4j&logoColor=D5A477)
 
 **Frontend, Cloud & Tooling**
 
-![React](https://img.shields.io/badge/React-11001C?style=for-the-badge&logo=react&logoColor=B388FF)
-![Next.js](https://img.shields.io/badge/Next.js-11001C?style=for-the-badge&logo=nextdotjs&logoColor=B388FF)
-![Docker](https://img.shields.io/badge/Docker-11001C?style=for-the-badge&logo=docker&logoColor=B388FF)
-![AWS](https://img.shields.io/badge/AWS-11001C?style=for-the-badge&logo=amazonaws&logoColor=B388FF)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-11001C?style=for-the-badge&logo=googlecloud&logoColor=B388FF)
-![Git](https://img.shields.io/badge/Git-11001C?style=for-the-badge&logo=git&logoColor=B388FF)
+![React](https://img.shields.io/badge/React-1C120D?style=for-the-badge&logo=react&logoColor=D5A477)
+![Next.js](https://img.shields.io/badge/Next.js-1C120D?style=for-the-badge&logo=nextdotjs&logoColor=D5A477)
+![Docker](https://img.shields.io/badge/Docker-1C120D?style=for-the-badge&logo=docker&logoColor=D5A477)
+![AWS](https://img.shields.io/badge/AWS-1C120D?style=for-the-badge&logo=amazonaws&logoColor=D5A477)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-1C120D?style=for-the-badge&logo=googlecloud&logoColor=D5A477)
+![Git](https://img.shields.io/badge/Git-1C120D?style=for-the-badge&logo=git&logoColor=D5A477)
 
 ---
 
@@ -104,7 +104,7 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 
 Research direction: correlating heterogeneous digital evidence through temporal and trust-aware graph representations to support explainable investigative workflows.
 
-[![Zenodo](https://img.shields.io/badge/Zenodo-Research%20Publication-11001C?style=for-the-badge&logo=zenodo&logoColor=B388FF)](https://doi.org/10.5281/zenodo.24435343)
+[![Zenodo](https://img.shields.io/badge/Zenodo-Research%20Publication-1C120D?style=for-the-badge&logo=zenodo&logoColor=D5A477)](https://doi.org/10.5281/zenodo.24435343)
 
 ---
 
@@ -112,9 +112,9 @@ Research direction: correlating heterogeneous digital evidence through temporal 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=neurosharma05-coder&show_icons=true&hide_border=true&bg_color=11001C&title_color=B388FF&icon_color=B388FF&text_color=EDE7F6&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=neurosharma05-coder&show_icons=true&hide_border=true&bg_color=1C120D&title_color=D5A477&icon_color=D5A477&text_color=F1E5D8&rank_icon=github" alt="GitHub statistics" />
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=neurosharma05-coder&theme=midnight-purple&hide_border=true&background=11001C&ring=B388FF&fire=B388FF&currStreakLabel=EDE7F6)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=neurosharma05-coder&theme=dark&hide_border=true&background=1C120D&ring=D5A477&fire=D5A477&currStreakLabel=F1E5D8)](https://git.io/streak-stats)
 
 </div>
 
@@ -123,7 +123,7 @@ Research direction: correlating heterogeneous digital evidence through temporal 
 ### ◈ Contribution Graph
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/8B5CF6/neurosharma05-coder" width="100%" alt="GitHub contribution graph" />
+  <img src="https://ghchart.rshah.org/B77B4D/neurosharma05-coder" width="100%" alt="GitHub contribution graph" />
 </div>
 
 ---
