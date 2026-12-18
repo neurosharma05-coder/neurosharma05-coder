@@ -35,7 +35,7 @@
 
 B.Tech Computer Science (AI) student working across **Cybersecurity, Governance Risk & Compliance (GRC), AI engineering, and cloud-native application development**.
 
-I enjoy engineering systems where security, data, and intelligent automation meet — from digital-evidence correlation and document intelligence to AI-driven analysis workflows.
+I enjoy engineering systems where security, data, and intelligent automation meet: from digital-evidence correlation and document intelligence to AI-driven analysis workflows.
 
 - **Security:** Web security, security fundamentals, privacy by design, DPDP Act, NIST CSF
 - **AI & Data:** Applied ML, computer vision, NLP, knowledge graphs, agentic AI
@@ -100,7 +100,7 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 
 ### ◈ Research
 
-**TRACE — GNN-Based Time-Trust Knowledge Graph Framework**
+**TRACE : GNN-Based Time-Trust Knowledge Graph Framework**
 
 Research direction: correlating heterogeneous digital evidence through temporal and trust-aware graph representations to support explainable investigative workflows.
 
