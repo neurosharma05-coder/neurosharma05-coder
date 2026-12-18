@@ -1,121 +1,104 @@
 <div align="center">
 
-<a href="https://youtu.be/AbtpZvC8aT4?si=U1-8XhtAVb7wKv-S">
-  <img src="https://img.youtube.com/vi/AbtpZvC8aT4/maxresdefault.jpg" alt="A war against yourself" width="600" />
-</a>
+# Anubhav Sharma
 
-<br/>
+**Cybersecurity (GRC) · AI Engineering · Cloud & Application Security**
 
-<!-- Animated Header -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Ayo!+Anubhav+this+Side+%F0%9F%91%8B%3BEthical+Hacker%3B2x+faster+MVP+Delivery" alt="Typing SVG" />
-</a>
+Building secure, evidence-driven software across cybersecurity, digital forensics, and applied AI.
 
-<br/>
-
-*CSE (AI) undergraduate focused on Deployment, Cloud Computing, Agentic AI, and Cyber Security.*
+[LinkedIn](https://linkedin.com/in/sgtanubhav) · [Email](mailto:ianubhavsharma05@gmail.com) · [GitHub](https://github.com/neurosharma05-coder)
 
 </div>
 
 ---
 
-### 🚀 About Me
+## About
 
-B.Tech (2nd Year) Computer Science and Engineering (AI) student and Cybersecurity (GRC) practitioner with experience in healthcare and cybersecurity projects through hackathons and personal projects. Skilled in Ethical Hacking, Web Security, Google Cloud, Data Privacy (Privacy by Design and Privacy Principles), Docker, and Python, with a focus on building secure and practical solutions.
+I'm a B.Tech Computer Science and Engineering (AI) student interested in the engineering behind secure and dependable systems. My work spans application security, privacy-aware design, digital forensics, document intelligence, and AI-agent security.
 
-- 📫 **Contact:** [ianubhavsharma05@gmail.com](mailto:ianubhavsharma05@gmail.com)
-- 🔗 **LinkedIn:** [Anubhav Sharma](https://linkedin.com/in/sgtanubhav)
+I enjoy taking a problem from architecture to implementation: designing APIs, building backend services, integrating ML workflows, reviewing security boundaries, and improving the reliability of the overall system.
 
----
-
-### 🏆 Achievements
-
-- 🥇 **Aavishkar 5.0 Winner (2026):** Placed 1st out of 150+ teams by building an AI-driven early dementia detection system.
-- 🌟 **Top 60 Hacknovate 7.0 (2026):** Placed Top 60 out of 1200+ teams and working on an AIML-based Deepfake Detection System.
-- 🤺 **AMD-Ryzen Slingshot (2026):**  Selected for AMD-Slingshot Ideathon Top 200 out of 10,000+ teams.
-- 🎟️ **MLH-Major League Hacking:**    Participated for MLH-HexaFalls At JIS UNIVERSITY KOLKATA Top 500 out of 3,000+ teams.
-- ✈️ **HALXIITINDORE , ISRO:** Participated for National Level Hackathon At ISRO as well as HAL.
----
-
-### 💻 Tech Stack & Tools
-
-- 📝 **Languages:** Python, JavaScript, TypeScript
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,js,ts" /></a>
-
-- 🎨 **Frontend:** React, Vite, Tailwind CSS
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,vite,tailwind" /></a>
-
-- ⚙️ **Backend:** FastAPI, Node.js
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=fastapi,nodejs" /></a>
-
-- 🤖 **Machine Learning:** PyTorch, Scikit-learn, TensorFlow
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=pytorch,scikitlearn,tensorflow" /></a>
-
-- ☁️ **Cloud, DevOps & Tooling:** Docker, PostgreSQL, Supabase, Linux, Git
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,postgres,supabase,git" /></a>
-
-- 🔐 **Cyber Security:** Burp Suite Professional, bWAPP, DVWA, SQLmap
+**Current areas of focus**
+- Cybersecurity: web security, security engineering, GRC, and privacy by design
+- AI engineering: applied machine learning, computer vision, and agentic AI
+- Backend and platforms: Python, FastAPI, TypeScript, Docker, and PostgreSQL
+- Digital evidence: forensic data correlation, traceability, and accountable workflows
 
 ---
 
-### 🌟 Featured Projects
+## Selected Work
 
-#### 🧠 Stealth Healthcare AI Platform
-> **Advanced Multimodal AI diagnostic platform.**
-- **Stack:** React, FastAPI, PyTorch, Supabase
-- **Impact:** Developed an end-to-end platform utilizing state-of-the-art computer vision and machine learning for predictive healthcare analytics.
-- ![Status](https://img.shields.io/badge/Status-Under%20Development-orange?style=flat-square) ![Focus](https://img.shields.io/badge/Focus-HealthTech-blue?style=flat-square)
+### TraceGraph — Digital Forensics & Evidence Correlation
+A multi-source digital forensic correlation and crime-reconstruction framework. The project explores evidence ingestion, timeline normalization, entity correlation, graph-based relationship analysis, and reporting aligned with Section 63(4) of the Bharatiya Sakshya Adhiniyam, 2023.
 
-#### 🛡️ AI Security & Analysis Engine
-> **Automated Security Intelligence Platform.**
-- **Stack:** React, Python, PostgreSQL, Docker
-- **Impact:** Engineered a highly scalable system for automated binary analysis and vulnerability detection using advanced machine learning pipelines.
-- ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-red?style=flat-square)
+**Technologies:** Python, FastAPI, GraphSAGE, PyTorch, Next.js, TypeScript, Cytoscape.js, Neo4j, Docker.
 
-#### 🥗 Contextual AI Engine
-> **Behavioral intelligence and computer vision application.**
-- **Stack:** React, Tailwind, FastAPI, PyTorch
-- **Impact:** Built a real-time, context-aware analysis engine that processes complex unstructured data into actionable user insights. 
-- ![AI](https://img.shields.io/badge/Vision-PyTorch-EE4C2C?style=flat-square)
+[Research record — Zenodo](https://doi.org/10.5281/zenodo.24435343) · Source repository is private.
 
-#### 🔍 Secure Data Infrastructure
-> **Secure, compliant data processing platform.**
-- **Stack:** Vite, OpenCV, FFmpeg, Cloud Infrastructure
-- **Impact:** Deployed a highly secure, end-to-end infrastructure with strict cryptographic chain-of-custody compliance for sensitive data processing.
-- ![Focus](https://img.shields.io/badge/Focus-Data%20Compliance-blueviolet?style=flat-square)
+### DocExpert — Document Scrutiny & Regulatory Verification
+A document-validation platform for institutional approval workflows. It combines evidence-linked findings, configurable compliance checks, document intelligence, auditability, and human review. Automated findings remain advisory; authorized officials retain decision-making authority.
+
+**Technologies:** React, Vite, TypeScript, FastAPI, PostgreSQL, pgvector, Redis, Celery, OCR, OpenCV.
+
+Source repository is private. My contributions included design, backend development, debugging, and testing.
+
+### NeuroLab — Multimodal Dementia Risk Assessment
+A multimodal AI platform exploring early dementia risk assessment through speech, MRI, and cognitive signals, with explainability-oriented analysis.
+
+**Technologies:** Python, FastAPI, PyTorch, machine learning, computer vision, React.
+
+Source repository is private. This is a research-oriented project, not a clinical diagnostic system.
+
+### AgentGuard — Security for Autonomous AI Agents
+A cryptographic intent-verification prototype designed to check an AI agent's proposed actions before tool execution, with hold-and-review handling for actions that fall outside the declared intent.
+
+**Technologies:** Python, FastAPI, React/Next.js, n8n, MCP, ArmorIQ SDK.
+
+[View repository](https://github.com/neurosharma05-coder/Agent-Gaurd)
+
+### Heatwave Early Warning API
+A FastAPI service for estimating heat-stress risk from submitted observations and weather forecasts. Its potential-heatwave detection is a transparent screening heuristic, not an official warning or trained ML prediction.
+
+**Technologies:** Python, FastAPI, Open-Meteo.
+
+[View repository](https://github.com/neurosharma05-coder/DevX-Anubhav)
 
 ---
 
-### 📈 GitHub Analytics
+## Recognition
+
+- **Winner — Aavishkar 5.0 (2026):** 1st place among 150+ teams for an AI-based early dementia detection project.
+- **Top 60 — Hacknovate 7.0 (2026):** Selected among 1,200+ teams.
+- **WEBCRAFT 5.0 — Winner**
+- **3× Hackathon Finalist**
+
+---
+
+## Technical Toolkit
+
+| Area | Technologies & Concepts |
+|---|---|
+| Languages | Python, JavaScript, TypeScript |
+| Backend | FastAPI, Node.js, REST APIs |
+| Frontend | React, Next.js, Vite, Tailwind CSS |
+| AI / ML | PyTorch, scikit-learn, computer vision, model explainability |
+| Data & Infrastructure | PostgreSQL, pgvector, Redis, Docker |
+| Security | Web security, application security, privacy by design, GRC |
+| Digital Forensics | Evidence integrity, data correlation, audit trails, BSA 2023 |
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ianubhavsharma05&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ianubhavsharma05&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
-</div>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ianubhavsharma05&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-### 🏙️ 3D Contribution City & Activity Snake
-
-<div align="center">
-  <!-- 3D Contribution Graph (Requires GitHub Action) -->
-  <img src="https://raw.githubusercontent.com/ianubhavsharma05/ianubhavsharma05/main/profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" width="100%" />
-  
-  <br/><br/>
-  
-  <!-- GitHub Snake Eating Contributions (Requires GitHub Action) -->
-  <img src="https://raw.githubusercontent.com/ianubhavsharma05/ianubhavsharma05/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake" width="100%" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=neurosharma05-coder&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neurosharma05-coder&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
 </div>
 
 ---
+
 <div align="center">
-  <i>"See Beyonds Binaries"</i>
+
+*Secure by design. Evidence over assumptions. Human accountability at every step.*
+
 </div>
