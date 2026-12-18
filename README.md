@@ -1,4 +1,4 @@
- **Portfolio:** [sgtanubhav.netlify.app](https://sgtanubhav.netlify.app/)
+**Portfolio:** [sgtanubhav.netlify.app](https://sgtanubhav.netlify.app/)
 
 <div align="center">
   <img src="assets/profile-banner-2.webp" width="100%" alt="Anubhav Sharma profile banner" />
@@ -17,13 +17,12 @@
     </td>
     <td align="center" valign="middle" bgcolor="#2B1B12" style="padding:16px;">
       <font color="#FFFFFF"><b>4× HACKATHON FINALIST</b><br/>
-      Threat Detection • Full Stack Dev • Async/REST/gRPC • Microservices<br/>
-      Agentic AI &amp; RAG (LangGraph, pgvector, BGE) • ML — OCR/ELA/OpenCV<br/>
-      PII Privacy • VAPT (ZAP) • Docker • CI/CD • Jenkins • Gitleaks</font>
+      13+ Projects • 12+ Hackathons • Research Author<br/>
+      Cybersecurity • AI Engineering • Digital Forensics • Cloud-Native Systems<br/>
+      Agentic AI • ML/CV • Full-Stack Development • Privacy Engineering</font>
     </td>
   </tr>
 </table>
-
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Sharma-1C120D?style=for-the-badge&logo=linkedin&logoColor=D5A477)](https://www.linkedin.com/in/sgtanubhav)
 [![GitHub](https://img.shields.io/badge/GitHub-neurosharma05--coder-1C120D?style=for-the-badge&logo=github&logoColor=D5A477)](https://github.com/neurosharma05-coder)
@@ -35,28 +34,64 @@
 
 ### ◈ About
 
-B.Tech Computer Science (AI) student working across **Cybersecurity, Governance Risk & Compliance (GRC), AI engineering, and cloud-native application development**.
+Hey, I'm **Anubhav Sharma** — a Research Author, Developer, and Engineer, currently pursuing B.Tech in Computer Science (AI).
 
-I enjoy engineering systems where security, data, and intelligent automation meet: from digital-evidence correlation and document intelligence to AI-driven analysis workflows.
+I have worked across **13+ projects** and participated in **12+ hackathons**, building systems across cybersecurity, AI engineering, digital forensics, computer vision, intelligent automation, and cloud-native development.
 
-- **Security:** Web security, security fundamentals, privacy by design, DPDP Act, NIST CSF
-- **AI & Data:** Applied ML, computer vision, NLP, knowledge graphs, agentic AI
-- **Engineering:** Python, FastAPI, React, Next.js, PostgreSQL, Docker
-- **Approach:** Evidence-led engineering, measurable evaluation, traceability, and human oversight
+My work focuses on engineering practical systems where security, data, and intelligent automation meet — with an emphasis on evidence, measurable evaluation, traceability, and human oversight.
+
+- **Cybersecurity:** Web security, application security, agent security, firmware analysis, privacy by design, DPDP Act, and NIST CSF
+- **AI Engineering:** Machine learning, computer vision, NLP, knowledge graphs, and agentic AI
+- **Digital Forensics:** Evidence correlation, document intelligence, verification, and investigation workflows
+- **Engineering:** Python, FastAPI, React, Next.js, PostgreSQL, Docker, and cloud technologies
+
+---
+
+### ◈ Startup Initiatives & Platforms
+
+| Initiative | Description |
+| :--- | :--- |
+| **SAMRAKSHAN** | Disaster-response initiative focused on intelligent drone systems for aerial assistance and emergency payload delivery. |
+| **VegaForge** | Founder. A software-defined heterogeneous AI runtime designed to make local AI model training more accessible in memory-constrained environments. |
+| **TraceGraph** | Digital-forensics framework for correlating heterogeneous evidence through temporal and trust-aware knowledge graphs. |
+| **DocExpert** | Document intelligence and scrutiny platform for document analysis, evidence verification, and institutional review workflows. |
 
 ---
 
 ### ◈ Selected Projects
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| **[TraceGraph](https://github.com/neurosharma05-coder/TraceGraph)** | Digital-forensics evidence correlation and graph-based reconstruction | Python, FastAPI, Graph ML, Next.js, Neo4j |
-| **[DocExpert / THERMORA](https://github.com/neurosharma05-coder/repo_Frontend)** | Document intelligence, evidence review, and verification workflows | React, FastAPI, PostgreSQL, Redis, Docker |
-| **[NeuroLab](https://github.com/neurosharma05-coder/Neuro)** | Multimodal AI research for cognitive-health screening | Python, ML, Computer Vision |
-| **[Agent-Gaurd](https://github.com/neurosharma05-coder/Agent-Gaurd)** | Agent security and cryptographic intent verification | Python, Security Engineering |
-| **[Heatwave Early Warning API](https://github.com/neurosharma05-coder/DevX-Anubhav)** | Heat-risk screening and early-warning API | Python, FastAPI |
+| Project | Domain & Function |
+| :--- | :--- |
+| **[TraceGraph](https://github.com/neurosharma05-coder/TraceGraph)** | Digital forensics, multi-source evidence correlation, temporal knowledge graphs, and investigative reconstruction. |
+| **[DocExpert / THERMORA](https://github.com/neurosharma05-coder/repo_Frontend)** | Document intelligence, OCR extraction, PII analysis, evidence verification, and document scrutiny workflows. |
+| **[NeuroLab](https://github.com/neurosharma05-coder/Neuro)** | Multimodal healthcare AI for cognitive-health screening using speech, medical imaging, and cognitive indicators. |
+| **NutriFit** | Smart nutrition platform for food recognition, dietary awareness, eating-habit analysis, and personalised nutrition guidance. |
+| **RaceOS** | Racing intelligence platform analysing track conditions, weather changes, and their impact on racing strategies. |
+| **Agent Guard** | AI-agent security solution for authorised-action verification, access control, and prevention of unauthorised execution with human oversight. |
+| **Cinder** | Firmware security analysis for suspicious-element identification, malware detection, and cryptographic primitive recognition. |
+| **Heatwave Early Warning** | Public-safety heat-risk analysis using environmental indicators such as WBGT, heat index, wet-bulb temperature, and HSTI. |
+| **Offline Web Security Assessment** | Offline application-security assessment combining static and dynamic analysis workflows. |
+| **Multi-Agent Orchestration** | Agentic AI workflows for coordinated task execution and intelligent automation. |
+| **Chandrayaan-2 Lunar Ice Analysis** | Computer-vision research exploring subsurface ice detection near the lunar south pole. |
+| **Turbojet Digital Twin** | Digital-twin concept for monitoring a four-stage turbojet engine and assessing operational health. |
 
-> Project descriptions summarize repository goals; model performance and production readiness should be evaluated from the implementation and reproducible tests.
+> Project descriptions summarise the respective work. Refer to the linked repositories and project documentation for implementation details, evaluation methodology, and current status.
+
+---
+
+### ◈ Research Publications
+
+**1. TRACE: GNN-Based Time-Trust Knowledge Graph Framework**
+
+Research on decomposing heterogeneous digital evidence into entities and relationships, preserving chain of custody with SHA-256, and supporting evidence workflows aligned with Section 63(4) of the Bharatiya Sakshya Adhiniyam (BSA), 2023. The work explores seven model tasks using Indian datasets, including Hinglish chat intent, UPI mule-risk analysis, bank-statement anomalies, network anomalies, IoT intrusion, graph-link scoring, and vehicle detection.
+
+[![Zenodo](https://img.shields.io/badge/Zenodo-Read%20Publication-1C120D?style=for-the-badge&logo=zenodo&logoColor=D5A477)](https://zenodo.org/records/24435343)
+
+**2. VegaForge: Memory-Constrained AI Model Training**
+
+A study comparing native CPU execution, bounded streaming, and the VegaForge runtime under controlled workloads, memory budgets, and training settings. It explores matrix/vector kernels, out-of-core tensor operations, and training small vision models from random initialisation.
+
+[![Zenodo](https://img.shields.io/badge/Zenodo-Read%20Publication-1C120D?style=for-the-badge&logo=zenodo&logoColor=D5A477)](https://zenodo.org/records/24689415)
 
 ---
 
@@ -96,17 +131,7 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 | **Aavishkar 5.0 (2026)** | Winner — 1st place among 150+ teams; AI-based early dementia detection |
 | **Hacknovate 7.0** | Top 60 among 1,200+ teams |
 | **WEBCRAFT 5.0** | Winner |
-| **Hackathon Track Record** | 3× Hackathon Finalist |
-
----
-
-### ◈ Research
-
-**TRACE : GNN-Based Time-Trust Knowledge Graph Framework**
-
-Research direction: correlating heterogeneous digital evidence through temporal and trust-aware graph representations to support explainable investigative workflows.
-
-[![Zenodo](https://img.shields.io/badge/Zenodo-Research%20Publication-1C120D?style=for-the-badge&logo=zenodo&logoColor=D5A477)](https://doi.org/10.5281/zenodo.24435343)
+| **Hackathon Track Record** | 4× Hackathon Finalist |
 
 ---
 
