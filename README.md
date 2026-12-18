@@ -1,11 +1,11 @@
-🌐 **Main Portfolio:** [sgtanubhav.netlify.app](https://sgtanubhav.netlify.app/)
+ **Portfolio:** [sgtanubhav.netlify.app](https://sgtanubhav.netlify.app/)
 
 <div align="center">
   <a href="https://neurosharma05-coder.github.io/neurosharma05-coder/">
     <img src="assets/profile-animation.svg" width="100%" alt="Animated brown cinematic portfolio preview — click to open the interactive portfolio" />
   </a>
   <br/>
-  <a href="https://neurosharma05-coder.github.io/neurosharma05-coder/"><b>OPEN THE INTERACTIVE CINEMATIC PORTFOLIO ↗</b></a>
+  <a href="https://neurosharma05-coder.github.io/neurosharma05-coder/"><b>•</b></a>
 </div>
 
 <div align="center">
