@@ -94,7 +94,6 @@ Research direction: correlating heterogeneous digital evidence through temporal 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=neurosharma05-coder&show_icons=true&hide_border=true&bg_color=11001C&title_color=B388FF&icon_color=B388FF&text_color=EDE7F6&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neurosharma05-coder&layout=compact&hide_border=true&bg_color=11001C&title_color=B388FF&text_color=EDE7F6" alt="Top languages" />
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=neurosharma05-coder&theme=midnight-purple&hide_border=true&background=11001C&ring=B388FF&fire=B388FF&currStreakLabel=EDE7F6)](https://git.io/streak-stats)
 
@@ -105,7 +104,7 @@ Research direction: correlating heterogeneous digital evidence through temporal 
 ### ◈ Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=neurosharma05-coder&bg_color=11001C&color=EDE7F6&line=8B5CF6&point=B388FF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://ghchart.rshah.org/8B5CF6/neurosharma05-coder" width="100%" alt="GitHub contribution graph" />
 </div>
 
 ---
